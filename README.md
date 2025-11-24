@@ -1,53 +1,61 @@
-# House-Price-Prediction
-A machine learning project that predicts median house prices using the California Housing Dataset. Built using Python, Pandas, Scikit-Learn, and Matplotlib.
+# 🏡 House Price Prediction (Linear Regression)
 
-📌 Project Overview
+A simple Machine Learning project that predicts house prices using the **California Housing Dataset** and a **Linear Regression** model.
 
-This project builds a Linear Regression model to predict house prices based on several housing-related features such as average income, number of rooms, house age, population, etc.
+---
 
-The goal is to demonstrate a complete end-to-end ML workflow:
+## 📌 Overview
+This project demonstrates a complete ML workflow:
+- Load dataset  
+- Explore data (EDA)  
+- Preprocess & scale features  
+- Split data into train/test sets  
+- Train a Linear Regression model  
+- Evaluate using MSE & R² Score  
 
-Loading a dataset
+---
 
-Exploratory data analysis (EDA)
+## 📂 Dataset
+Dataset used: `fetch_california_housing()` from scikit-learn.
 
-Preprocessing & scaling
+**Features include:**
+- Median income  
+- House age  
+- Avg rooms  
+- Avg bedrooms  
+- Population  
+- Avg occupancy  
+- Latitude & longitude  
 
-Model training
+**Target:**  
+- `MedHouseValue` (median house price)
 
-Model evaluation
-📂 Dataset: California Housing Dataset
+---
 
-We use the fetch_california_housing() dataset provided by Scikit-Learn.
+## 🔧 Technologies Used
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Scikit-Learn  
 
-Features include:
+---
 
-Median income
+## 🚀 Steps Performed
+1. Loaded dataset and converted to Pandas DataFrame  
+2. Checked statistics (`df.describe()`) and missing values  
+3. Plotted histogram of house prices  
+4. Standardized features using `StandardScaler()`  
+5. Split data (80% train, 20% test)  
+6. Trained Linear Regression model  
+7. Evaluated using MSE & R²  
 
-House age
+---
 
-Average rooms
+## 📊 Results
+Mean Squared Error (MSE): 0.5559
+R² Score: 0.5758
 
-Average bedrooms
-
-Population
-
-Average occupancy
-
-Latitude & Longitude
-
-Target variable:
-
-MedHouseValue (Median house value in $100,000s)
-
-🔧 Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Scikit-Learn
+## 📝 Conclusion
+The Linear Regression model provides a decent baseline for predicting house prices.  
+Accuracy can be improved using advanced models like Random Forest or Gradient Boosting.
